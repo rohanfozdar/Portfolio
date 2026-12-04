@@ -299,6 +299,49 @@ img {
   margin: 0.7rem 0 0;
 }
 
+.pub-authors {
+  font-size: 0.95rem;
+  color: var(--text);
+  margin: 0 0 0.2rem;
+}
+
+.pub-authors strong {
+  font-weight: 600;
+}
+
+.pub-status {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+  background: var(--accent-wash);
+  border-radius: 4px;
+  padding: 0.12rem 0.45rem;
+  margin: 0;
+}
+
+.sublist,
+.plain-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.sublist li,
+.plain-list li {
+  margin: 0 0 0.6rem;
+}
+
+.sublist li::marker,
+.plain-list li::marker {
+  color: var(--accent);
+}
+
+.sublist .pub-links {
+  margin-top: 0.5rem;
+}
+
 .role h3 {
   font-size: 1.05rem;
   margin: 0 0 0.25rem;

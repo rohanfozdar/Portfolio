@@ -29,4 +29,4 @@ For a user site (`https://rohanfozdar.github.io/`), keep the default base path o
 
 For a project site (`https://<user>.github.io/<repo>/`), set the repository variable `BASE_PATH` to `/<repo>/` (Settings → Secrets and variables → Actions → Variables). The workflow passes that value into the Vite build.
 
-The CV button links to `public/resume.pdf`, published with the site.
+The CV button links to `public/cv.pdf`, published with the site.
