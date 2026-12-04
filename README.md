@@ -2,7 +2,7 @@
 
 Personal site for Rohan Fozdar: a short bio, work history, and selected projects. The layout follows a quiet academic page — a single reading column, Petrona, and a faint Game of Life background.
 
-The portrait is a monogram placeholder. To use a photo, add `public/photo.jpg` and change the image `src` in `index.html` from `%BASE_URL%photo.svg` to `%BASE_URL%photo.jpg`.
+The portrait is `public/photo.jpg`, a square image shown cropped to a circle. To change it, replace that file with another square photo.
 
 ## Run locally
 

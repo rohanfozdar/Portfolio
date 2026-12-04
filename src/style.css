@@ -156,7 +156,7 @@ img {
   width: 152px;
   height: 152px;
   object-fit: cover;
-  border-radius: 16px;
+  border-radius: 50%;
   border: 1px solid var(--line);
   background: var(--accent-wash);
   box-shadow:
