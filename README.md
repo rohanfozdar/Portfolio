@@ -2,7 +2,7 @@
 
 Personal site for Rohan Fozdar: a short bio, work history, and selected projects. The layout follows a quiet academic page — a single reading column, Petrona, and a faint Game of Life background.
 
-The portrait is a monogram placeholder. To use a photo, add `public/photo.jpg` and change the image `src` in `index.html` from `%BASE_URL%photo.svg` to `%BASE_URL%photo.jpg`.
+The portrait is `public/photo.jpg`, a square image shown cropped to a circle. To change it, replace that file with another square photo.
 
 ## Run locally
 
@@ -29,4 +29,4 @@ For a user site (`https://rohanfozdar.github.io/`), keep the default base path o
 
 For a project site (`https://<user>.github.io/<repo>/`), set the repository variable `BASE_PATH` to `/<repo>/` (Settings → Secrets and variables → Actions → Variables). The workflow passes that value into the Vite build.
 
-The CV button links to `public/resume.pdf`, published with the site.
+The CV button links to `public/cv.pdf`, published with the site.

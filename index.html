@@ -6,7 +6,7 @@
     <title>Rohan Fozdar</title>
     <meta
       name="description"
-      content="Rohan Fozdar is a junior AI engineer at Frontline Performance Group. This page has a short bio, work, and selected projects."
+      content="Rohan Fozdar is a mathematics and data science student at Knox College researching the security of large language models and retrieval-augmented generation."
     />
     <meta name="author" content="Rohan Fozdar" />
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
@@ -25,7 +25,7 @@
       <div class="middle-container">
         <article class="page">
           <div class="top-right">
-            <a class="btn" href="%BASE_URL%resume.pdf">
+            <a class="btn" href="%BASE_URL%cv.pdf" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path
                   fill="currentColor"
@@ -37,11 +37,10 @@
           </div>
 
           <header class="hero">
-            <!-- Swap photo.svg for photo.jpg after adding public/photo.jpg -->
-            <img class="hero-photo" src="%BASE_URL%photo.svg" alt="Rohan Fozdar" width="152" height="152" />
+            <img class="hero-photo" src="%BASE_URL%photo.jpg" alt="Rohan Fozdar" width="152" height="152" />
             <div class="hero-text">
               <h1 class="hero-name">Rohan Fozdar</h1>
-              <p class="eyebrow hero-eyebrow">Jr AI Engineer at Frontline Performance Group</p>
+              <p class="eyebrow hero-eyebrow">Mathematics &amp; Data Science · Knox College</p>
               <div class="hero-links">
                 <a class="icon" href="https://github.com/rohanfozdar" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -79,131 +78,205 @@
             </div>
           </header>
 
-          <section class="section">
+          <section class="section" id="about">
             <p class="eyebrow">About</p>
             <p>
-              I'm a junior AI engineer at
-              <a href="https://frontlinepg.com/" target="_blank" rel="noopener noreferrer">Frontline Performance Group</a>,
-              where I build AI systems for hospitality brands including Marriott, Hilton, Jumeirah, and Hyatt.
-              I studied pure mathematics and data science at
-              <a href="https://www.knox.edu/" target="_blank" rel="noopener noreferrer">Knox College</a>,
-              and I'm also founding a stealth startup.
+              I'm a senior at
+              <a href="https://www.knox.edu/" target="_blank" rel="noopener noreferrer">Knox College</a>
+              studying mathematics and data science (B.S. expected June 2027). My research is on the security of
+              large language models: how retrieval-augmented generation can be attacked through poisoned context,
+              how deployment choices such as retrieval depth, weight precision, and sampling temperature change a
+              system's vulnerability, and how to build defenses that hold up at both retrieval and generation time.
+              I approach these questions with statistical modeling, including Bayesian mixed-effects models.
             </p>
             <p>
-              I'm based in Chicago, and I'm interested in AI and machine learning architectures and how they get implemented.
-              If you'd like to get in touch, use one of the links above.
+              I also work on time-series forecasting with foundation models and on multi-agent LLM systems for
+              trading. Alongside research, I've built applied AI and quantitative systems at Frontline Performance
+              Group, Monarch Networth Capital, and MeasureOne. If you'd like to get in touch, use one of the links above.
             </p>
           </section>
 
-          <section class="section">
-            <p class="eyebrow">Work</p>
-
-            <article class="role">
-              <h3>Junior AI Engineer</h3>
-              <p class="role-meta">Frontline Performance Group · current</p>
-              <p>
-                Building AI systems used by Marriott, Hilton, Jumeirah, Hyatt, and other hospitality brands.
-              </p>
-            </article>
-
-            <article class="role">
-              <h3>Quantitative Analytics Intern</h3>
-              <p class="role-meta">Monarch Networth Capital · Nov 2025 – Jan 2026</p>
-              <p>
-                Designed a momentum trading strategy on NSE ETFs using time-trend derivatives. The backtest
-                returned 45% with a 3.43 Sharpe on BankNifty over one year. A moving-average strategy, comparing
-                the current market price with the moving average, returned 3100% with a 2.86 Sharpe on Nifty over 25 years.
-              </p>
-            </article>
-
-            <article class="role">
-              <h3>Mathematics Teaching Assistant</h3>
-              <p class="role-meta">Knox College Department of Mathematics · Mar 2024 – present</p>
-              <p>
-                Wrote class material and led recitations for Calculus I–III, discrete math, linear algebra,
-                foundations of analysis, methods of proof, differential equations, mathematical statistics, and
-                financial math. Graded homework and exams, and hosted department tutoring sessions with the other TAs.
-              </p>
-            </article>
-
-            <article class="role">
-              <h3>AI Intern</h3>
-              <p class="role-meta">MeasureOne · Jun 2023 – Aug 2023</p>
-              <p>
-                Fine-tuned early ChatGPT models on prompt–completion pairs so they could match client data tables
-                and generate parser code. Built a preprocessing pipeline that normalized heterogeneous transcript
-                formats and cut manual engineering workload by 25%.
-              </p>
-            </article>
-          </section>
-
-          <section class="section" id="projects">
-            <p class="eyebrow">Projects</p>
-            <p class="muted papers-note">
-              Selected work. More lives on
-              <a href="https://github.com/rohanfozdar" target="_blank" rel="noopener noreferrer">GitHub</a>.
-            </p>
+          <section class="section" id="publications">
+            <p class="eyebrow">Publications</p>
+            <p class="muted papers-note">Manuscripts and conference submissions.</p>
             <ol class="pub-list">
               <li class="pub">
                 <span class="pub-num">01</span>
                 <div class="pub-main">
-                  <h3 class="pub-title">ERCOT Electricity Forecaster</h3>
-                  <p class="pub-meta">
-                    XGBoost spot-price model trained on nine data sources from 2016–2024. Spike-rate accuracy of
-                    58.8%, against 28.9% for the day-ahead market, with grid-stress signals up to 144 hours ahead.
-                    An extension using IBM Research's Tiny Time Mixers was in testing, set to conclude June 2026.
-                  </p>
-                  <p class="pub-links">
-                    <a href="https://github.com/rohanfozdar/Electricity-Price-Forecaster" target="_blank" rel="noopener noreferrer">code</a>
-                  </p>
+                  <h3 class="pub-title">From Retrieval to Generation: A Layered Defense against Poisoned Context</h3>
+                  <p class="pub-authors"><strong>R. Fozdar</strong> · 2027</p>
+                  <p class="pub-meta">Senior Honors Thesis in Data Science, Knox College.</p>
+                  <p class="pub-status">In preparation</p>
                 </div>
               </li>
               <li class="pub">
                 <span class="pub-num">02</span>
                 <div class="pub-main">
-                  <h3 class="pub-title">Promotion Gauger</h3>
-                  <p class="pub-meta">
-                    Sentiment tool for the Knox Consulting Club. It pulls Google News and Amazon reviews for a
-                    promotion and scores each source with a retail-tuned RoBERTa model on price perception, brand
-                    sentiment, and urgency.
-                  </p>
-                  <p class="pub-links">
-                    <a href="https://promotion-gauger-gpizk83vr88fbfv8ijlaho.streamlit.app/" target="_blank" rel="noopener noreferrer">demo</a>
-                    <a href="https://github.com/rohanfozdar/promotion-gauger" target="_blank" rel="noopener noreferrer">code</a>
-                  </p>
+                  <h3 class="pub-title">How Inference Settings Shape LLM Attack Success: Evidence from Mixed-Effects Models</h3>
+                  <p class="pub-authors"><strong>R. Fozdar</strong> · 2027</p>
+                  <p class="pub-meta">Senior Honors Thesis in Data Science, Knox College.</p>
+                  <p class="pub-status">In preparation</p>
                 </div>
               </li>
               <li class="pub">
                 <span class="pub-num">03</span>
                 <div class="pub-main">
-                  <h3 class="pub-title">AutoSearch</h3>
+                  <h3 class="pub-title">Zero-Shot Augmented Gradient Boosting for Electricity Price Forecasting</h3>
+                  <p class="pub-authors"><strong>R. Fozdar</strong> · 2026</p>
                   <p class="pub-meta">
-                    Job-search platform that ingests listings, scores them against a résumé with FAISS and
-                    sentence-transformers, and ranks them with an ATS microservice.
+                    Junior Capstone Thesis in Mathematics, Knox College. Submitted to the IEEE PES General Meeting 2027.
                   </p>
+                  <p class="pub-status">Under review</p>
                   <p class="pub-links">
-                    <a href="https://job-finder-pi-ten.vercel.app" target="_blank" rel="noopener noreferrer">demo</a>
-                    <a href="https://github.com/rohanfozdar/job-finder" target="_blank" rel="noopener noreferrer">code</a>
-                  </p>
-                </div>
-              </li>
-              <li class="pub">
-                <span class="pub-num">04</span>
-                <div class="pub-main">
-                  <h3 class="pub-title">Binomial Options Pricer</h3>
-                  <p class="pub-meta">
-                    Binomial pricer with live Yahoo Finance data, Treasury yields as the risk-free rate, and a 3D
-                    implied-volatility surface, built to show how implied volatility moves with the market.
-                    Increased enrollment in Financial Mathematics (Math 227) by 30%, and received Richter Grant
-                    funding from the Knox Department of Mathematics.
-                  </p>
-                  <p class="pub-links">
-                    <a href="https://rohanfozdar.github.io/options-pricer/" target="_blank" rel="noopener noreferrer">website</a>
-                    <a href="https://github.com/rohanfozdar/options-pricer" target="_blank" rel="noopener noreferrer">code</a>
+                    <a href="https://github.com/rohanfozdar/Electricity-Price-Forecaster" target="_blank" rel="noopener noreferrer">code</a>
                   </p>
                 </div>
               </li>
             </ol>
+          </section>
+
+          <section class="section" id="research">
+            <p class="eyebrow">Research</p>
+
+            <article class="role">
+              <h3>Senior Honors Thesis in Data Science</h3>
+              <p class="role-meta">Knox College · 2026 – present</p>
+              <p>
+                Studying how deployment settings change the vulnerability of retrieval-augmented generation across
+                four attack types: corpus poisoning, gradient-based jailbreaks, embedding inversion, and context leakage.
+                I reproduced published attacks on Vicuna-7B/13B and Llama-2-7B/13B-Chat and ran a five-factor
+                deployment grid crossing retrieval depth (top-k), weight precision, temperature, max tokens, and
+                context cap. Attack success is modeled with Bayesian mixed-effects models to estimate main and
+                interaction effects, feeding a trade-off analysis of robustness against retrieval quality.
+              </p>
+              <p>
+                The second part designs a two-stage defense that pairs retrieval-time document fragmentation with a
+                generation-time attention-variance filter. Fragmentation covers the filter's failure when poison makes
+                up most of the context, and a low-compute, consistency-based fragment-scoring method aims to preserve
+                clean retrieval quality.
+              </p>
+            </article>
+
+            <article class="role">
+              <h3>Agentic Trading Systems</h3>
+              <p class="role-meta">Mentored by Sapan Shah, Head of Technology, MeasureOne · 2026 – present</p>
+              <p>
+                Investigating multi-agent architectures for an existing LLM-based trading framework that trades on
+                NSE markets.
+              </p>
+            </article>
+
+            <article class="role">
+              <h3>Junior Capstone Thesis in Mathematics</h3>
+              <p class="role-meta">Knox College · 2026</p>
+              <p>
+                Tested whether zero-shot forecasts from Chronos improve electricity price forecasts when added to
+                gradient-boosted trees. Six Chronos-derived features (mean, median, 10th and 90th percentiles,
+                interquantile spread, and exceedance fraction) brought mean absolute error to $9.94/MWh, against
+                $11.17/MWh for baseline XGBoost and $12.89/MWh for standalone Chronos.
+              </p>
+            </article>
+
+            <article class="role">
+              <h3>Department of Mathematics and Statistics</h3>
+              <p class="role-meta">Knox College · Sep 2024 – present</p>
+              <ul class="sublist">
+                <li>
+                  <strong>Racial bias and missing data in US traffic stops.</strong>
+                  Investigated racial bias and missing-data patterns across more than 200 million US traffic stops in
+                  the Stanford Open Policing Project, and what missing observations mean for statistical inference and
+                  the interpretation of racial disparities.
+                </li>
+                <li>
+                  <strong>LLM performance and cost.</strong>
+                  Compared the performance per dollar of open-source DeepSeek and the Claude API on a shared prompt set
+                  using paired bootstrap confidence intervals. The findings informed Knox College's allocation of AI resources.
+                </li>
+                <li>
+                  <strong>American options-pricing tool.</strong>
+                  A Flask/React teaching application that prices American options on live Nasdaq option chains,
+                  visualizes binomial trees of 100+ steps, and shows an interactive 3D implied-volatility surface.
+                  Funded by the Richter Research Fund.
+                  <span class="pub-links">
+                    <a href="https://rohanfozdar.github.io/options-pricer/" target="_blank" rel="noopener noreferrer">website</a>
+                    <a href="https://github.com/rohanfozdar/options-pricer" target="_blank" rel="noopener noreferrer">code</a>
+                  </span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="role">
+              <h3>Research Extern</h3>
+              <p class="role-meta">Stanford School of Medicine (remote) · Jun 2024 – Aug 2024</p>
+              <p>
+                Analyzed 20 million rows of video game log data in R to identify features predictive of substance
+                misuse among adolescents. Engineered 300+ features and built regularized regression and random forest
+                classifiers for high-dimensional data, using hypothesis testing, feature selection, and hyperparameter
+                tuning to improve AUC.
+              </p>
+            </article>
+          </section>
+
+          <section class="section" id="teaching">
+            <p class="eyebrow">Teaching</p>
+            <article class="role">
+              <h3>Tutor</h3>
+              <p class="role-meta">Knox College · Fall 2024 – present</p>
+              <ul class="plain-list">
+                <li>CS/STAT 312: Data Mining <span class="muted">(Winter 2027)</span></li>
+                <li>MATH 145: Calculus I <span class="muted">(Spring 2025)</span></li>
+                <li>MATH/STAT 225: Linear Models and Statistical Software <span class="muted">(Winter 2025)</span></li>
+                <li>MATH 175: Discrete Mathematics <span class="muted">(Fall 2024)</span></li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="section" id="industry">
+            <p class="eyebrow">Industry</p>
+
+            <article class="role">
+              <h3>AI Engineering Intern</h3>
+              <p class="role-meta">Frontline Performance Group · Jun 2026 – Sep 2026</p>
+              <p>
+                Built a multi-tenant RAG pipeline with approximate nearest neighbor retrieval, cross-encoder reranking,
+                and two LLM refinement passes, reaching 95% Hit@7 on a held-out query set. Also built a food and beverage
+                POS classification pipeline combining deterministic matching, semantic retrieval, and LLM inference with a
+                human feedback loop for uncertain predictions, and an in-video chatbot with timestamp-grounded citations.
+              </p>
+            </article>
+
+            <article class="role">
+              <h3>Quantitative Research Intern</h3>
+              <p class="role-meta">Monarch Networth Capital · Nov 2025 – Jan 2026</p>
+              <p>
+                Developed a dual-momentum BankNifty strategy based on rolling time derivatives, with an in-sample Sharpe
+                ratio of 1.8 over five years of intraday futures data after slippage. A one-month live paper-trading test
+                returned 3.2% on notional while BankNifty fell 1.2%. Also designed a Nifty mean-reversion strategy with a
+                Sharpe ratio of 1.5 over five years of tick-level data.
+              </p>
+            </article>
+
+            <article class="role">
+              <h3>AI Solutions Intern</h3>
+              <p class="role-meta">MeasureOne · Jun 2023 – Aug 2023, Winter 2023</p>
+              <p>
+                Built an academic transcript processing pipeline with Tesseract OCR and GPT-3.5 that produced structured
+                JSON, then redesigned it around GPT-4's vision capabilities, removing the OCR stage and cutting daily
+                manual processing by 80% while keeping human verification.
+              </p>
+            </article>
+          </section>
+
+          <section class="section" id="honors">
+            <p class="eyebrow">Honors &amp; Awards</p>
+            <ul class="plain-list">
+              <li>Knox Summer Scholars Program, $8,000 research award <span class="muted">(2025)</span></li>
+              <li>Paul K. and Evalyn Cook Richter Research Fund, $5,000 research grant <span class="muted">(2024)</span></li>
+              <li>Annual Carr Math Exam winner <span class="muted">(2025)</span></li>
+              <li>Dean's List and Knox College Scholar <span class="muted">(Dec 2024 – present)</span></li>
+              <li>Knox Next Genius Scholarship, $218,000 over four years</li>
+              <li>Frederick E. Wicks Scholarship, $16,000 over four years</li>
+            </ul>
           </section>
 
           <footer class="page-end">
